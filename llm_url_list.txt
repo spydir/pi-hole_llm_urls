@@ -1,0 +1,123 @@
+# Host file for AI platforms (ChatGPT/OpenAI, Claude/Anthropic, Perplexity)
+# NOTE: 0.0.0.0 entries BLOCK these domains. Use this file as a reference
+# for allowlisting in Pi-hole, or invert semantics if you feed it directly
+# into a blacklist pipeline.
+# ===================================================================
+# ChatGPT / OpenAI
+# ===================================================================
+
+0.0.0.0 openai.com
+0.0.0.0 api.openai.com
+0.0.0.0 chat.openai.com
+0.0.0.0 tcr9i.chat.openai.com
+0.0.0.0 chatgpt.com
+0.0.0.0 ios.chat.openai.com
+0.0.0.0 android.chat.openai.com
+0.0.0.0 desktop.chat.openai.com
+0.0.0.0 sora.com
+
+# Static assets / CDN
+0.0.0.0 oaistatic.com
+0.0.0.0 oaiusercontent.com
+0.0.0.0 files.oaiusercontent.com
+0.0.0.0 cdn.openaimerge.com
+
+# Streaming / realtime
+0.0.0.0 ab.chatgpt.com
+0.0.0.0 s.chatgpt.com
+
+# Advanced Voice Mode (LiveKit)
+0.0.0.0 chatgpt.livekit.cloud
+0.0.0.0 host.livekit.cloud
+0.0.0.0 turn.livekit.cloud
+
+# Feature flags (Statsig)
+0.0.0.0 statsig.com
+0.0.0.0 statsigapi.net
+0.0.0.0 events.statsigapi.net
+0.0.0.0 featureassets.org
+0.0.0.0 featuregates.org
+0.0.0.0 prodregistryv2.org
+
+# Auth (WorkOS)
+0.0.0.0 setup.workos.com
+0.0.0.0 forwarder.workos.com
+0.0.0.0 cdn.workos.com
+0.0.0.0 images.workoscdn.com
+0.0.0.0 workos.imgix.net
+
+# Billing (Stripe)
+0.0.0.0 js.stripe.com
+0.0.0.0 api.stripe.com
+0.0.0.0 m.stripe.com
+
+# Bot protection
+0.0.0.0 challenges.cloudflare.com
+
+# Telemetry / error reporting (optional)
+0.0.0.0 rum.browser-intake-datadoghq.com
+0.0.0.0 o33249.ingest.sentry.io
+0.0.0.0 o207216.ingest.sentry.io
+
+# Email / support (optional)
+0.0.0.0 ct.sendgrid.net
+0.0.0.0 intercomcdn.com
+0.0.0.0 js.intercomcdn.com
+0.0.0.0 intercom.io
+0.0.0.0 widget.intercom.io
+
+
+# ===================================================================
+# Claude / Anthropic
+# ===================================================================
+
+# Core service
+0.0.0.0 anthropic.com
+0.0.0.0 api.anthropic.com
+0.0.0.0 claude.ai
+0.0.0.0 claude.com
+0.0.0.0 platform.claude.com
+0.0.0.0 console.anthropic.com
+0.0.0.0 downloads.claude.ai
+
+# Artifact viewer sandbox
+0.0.0.0 claudeusercontent.com
+0.0.0.0 bridge.claudeusercontent.com
+
+# Installer / updater / marketplace
+0.0.0.0 storage.googleapis.com
+0.0.0.0 raw.githubusercontent.com
+
+# Telemetry / feature flags (optional)
+0.0.0.0 statsig.anthropic.com
+
+# Error reporting (optional)
+0.0.0.0 sentry.io
+
+
+# ===================================================================
+# Perplexity AI
+# ===================================================================
+
+# Core service
+0.0.0.0 perplexity.ai
+0.0.0.0 www.perplexity.ai
+0.0.0.0 api.perplexity.ai
+0.0.0.0 labs.perplexity.ai
+0.0.0.0 agent-proxy-sandbox.perplexity.ai
+0.0.0.0 browser-download.perplexity.ai
+
+# CDN / static assets
+0.0.0.0 r2cdn.perplexity.ai
+0.0.0.0 pplx-next-static-public.perplexity.ai
+0.0.0.0 assets.perplexity.ai
+
+# Enterprise / auth
+0.0.0.0 enterprise-auth.perplexity.ai
+0.0.0.0 enterprise-authkit.perplexity.ai
+
+# Shared auth provider
+0.0.0.0 accounts.google.com
+
+# Telemetry (optional)
+0.0.0.0 browser-intake-datadoghq.com
